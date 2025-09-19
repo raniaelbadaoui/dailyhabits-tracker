@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans",
+    "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Titles */
+.main-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #8B5CF6;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Input section */
+.input-section {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.input-form {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.routine-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  font-size: 1.125rem;
+  outline: none;
+}
+
+.routine-input:focus {
+  border-color: #8B5CF6;
+}
+
+.user-select {
+  width: 8rem;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  font-size: 1.125rem;
+  outline: none;
+  background: white;
+}
+
+.user-select:focus {
+  border-color: #8B5CF6;
+}
+
+/* Add button */
+.add-button {
+  background-color: #8B5CF6;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  font-size: 1.125rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #EDE9FE;
+  transform: translateY(-1px);
+}
+
+/* Users grid */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.user-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.user-header {
+  text-align: center;
+  padding: 1.5rem 1.5rem 1rem;
+}
+
+.user-avatar {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #EDE9FE;
+  margin: 0 auto 1rem;
+}
+
+.user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+/* Progress bar */
+.progress-bar {
+  width: 100%;
+  background-color: #EDE9FE;
+  border-radius: 9999px;
+  height: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.progress-fill {
+  height: 0.75rem;
+  border-radius: 9999px;
+  background-color: #8B5CF6;
+  transition: all 0.3s ease;
+}
+
+/* Routine list */
+.routines-list {
+  padding: 0 1.5rem 1.5rem;
+}
+
+.routine-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.routine-item:last-child {
+  border-bottom: none;
+}
+
+.routine-name {
+  flex: 1;
+  font-size: 1rem;
+  color: #374151;
+  cursor: pointer;
+}
+
+.routine-name.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.routine-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Routine buttons */
+.button-done {
+  background-color: #8B5CF6;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button-done:hover {
+  background-color: #EDE9FE;
+  transform: translateY(-2px);
+}
+
+.button-cancel {
+  background-color: #f59e0b;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button-cancel:hover {
+  background-color: #d97706;
+  transform: translateY(-2px);
+}
+
+.button-delete {
+  background-color: #ef4444;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button-delete:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-title {
+    font-size: 2rem;
+  }
+
+  .input-form {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .routine-input,
+  .user-select {
+    width: 100%;
+  }
+
+  .users-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
