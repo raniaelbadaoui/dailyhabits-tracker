@@ -38,7 +38,7 @@
 }
 
 .routine-input:focus {
-  border-color: #059669;
+  border-color: #e5e7eb;
 }
 
 .user-select {
@@ -52,5 +52,5 @@
 }
 
 .user-select:focus {
-  border-color: #059669;
+  border-color: #e5e7eb;
 }
